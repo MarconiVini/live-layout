@@ -539,6 +539,17 @@
       .hero-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
       .hero-visual { order: -1; }
       .hero-frame img { height: clamp(300px, 60vw, 420px); }
+      /* Em telas estreitas a pílula quebrava linha e virava uma mancha sobre a foto:
+         vira faixa compacta ancorada na base do card */
+      .hero-badge {
+        left: 12px; right: 12px; bottom: 12px;
+        border-radius: 18px;
+        padding: 10px 14px;
+        gap: 10px;
+      }
+      .hero-badge img { width: 34px; height: 34px; }
+      .hero-badge b { font-size: .8rem; }
+      .hero-badge small { font-size: .68rem; }
       .footer-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 560px) {
@@ -549,6 +560,8 @@
       .eyebrow { font-size: .74rem; letter-spacing: .18em; text-wrap: balance; }
       .rating-card { flex-direction: row; }
       .cta-actions .btn { width: 100%; }
+      .wa-float { right: 16px; bottom: 16px; width: 52px; height: 52px; }
+      .wa-float svg { width: 24px; height: 24px; }
     }
   </style>
 </head>
